@@ -406,6 +406,12 @@ header nav {
   margin: 0px auto;
   display: flex;
 }
+.adv-block-title h2{
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 52px;
+  text-align: center;
+}
 .adv-grid{
   grid-template-columns: repeat(4,1fr);
   gap: 16px;
@@ -459,6 +465,10 @@ header nav {
 }
 
 @media only screen and  (max-width: 760px) {
+.adv-block-title h2{
+  font-size: 32px;
+  line-height: 40px;
+}
 .adv-grid{
   grid-template-columns: 1fr;
 }
@@ -491,7 +501,7 @@ header nav {
   gap: 8px;
   display: flex;
 }
-.title-center h2{
+.project-block-title h2{
   font-size: 44px;
   font-weight: 600;
   line-height: 52px;
@@ -540,7 +550,7 @@ header nav {
   color: #000;
   background-color: #fff;
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 24px;
   cursor: pointer;
   text-wrap: nowrap;
@@ -550,14 +560,13 @@ header nav {
   gap: 6px;
   height: fit-content;
   padding: 7px 18px;
-  padding-left: 12px;
   display: flex;
 }
 .project-link-buttom{
   color: #fff;
   background: #121416;
-  font-size: 15px;
-  font-weight: 500;
+  font-size: 16px;
+  font-weight: 600;
   line-height: 24px;
   border-radius: 100px;
   padding: 7px 18px;
@@ -598,6 +607,10 @@ header nav {
 .projects-block{
   gap: 72px;
 }
+.project-block-title h2{
+  font-size: 32px;
+  line-height: 40px;
+}
 .project-card{
   grid-template-columns: 1fr;
   row-gap: 32px;
@@ -606,6 +619,13 @@ header nav {
   border-radius: 20px;
   order: -1;
   height: 264px;
+}
+}
+
+@media only screen and  (max-width: 760px) {
+.adv-block-title h2{
+  font-size: 32px;
+  line-height: 40px;
 }
 }
 
