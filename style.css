@@ -630,7 +630,7 @@ header nav {
   gap: 16px 32px;
 }
 .project-buttoms {
-  gap: 8px 12px;
+  gap: 8px 13px;
 }
 .project-photo-buttom{
   padding: 6px 10px;
@@ -748,6 +748,9 @@ flex-direction: column;
 }
 
 @media only screen and (max-width: 760px) {
+.footer-box-main {
+  width: 100%;
+}
 .footer-box-list{
   grid-template-columns: repeat(2,1fr);
 }
