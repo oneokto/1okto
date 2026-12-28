@@ -467,8 +467,8 @@ header nav {
 
 @media only screen and  (max-width: 760px) {
 .adv-block-title h2{
-  font-size: 32px;
-  line-height: 40px;
+  font-size: 28px;
+  line-height: 36px;
   text-align: left;
 }
 .adv-grid{
@@ -479,7 +479,7 @@ header nav {
   padding: 24px;
 }
 .adv-card img {
-  scale: 0.8;
+  scale: 0.9;
 }
 }
 
@@ -622,8 +622,8 @@ header nav {
 
 @media only screen and  (max-width: 760px) {
 .adv-block-title h2{
-  font-size: 32px;
-  line-height: 40px;
+  font-size: 28px;
+  line-height: 36px;
   text-align: left;
 }
 }
