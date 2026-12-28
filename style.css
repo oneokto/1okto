@@ -370,7 +370,7 @@ header nav {
 
 @media only screen and (max-width: 760px) {
 .main-container{
-  padding: 24px 24px;
+  padding: 20px;
 }
 .home-column{
   gap: 24px;
@@ -476,7 +476,7 @@ header nav {
 }
 .adv-card{
   min-height: 200px;
-  padding: 24px;
+  padding: 16px;
 }
 .adv-card img {
   scale: 0.9;
@@ -560,7 +560,7 @@ header nav {
   align-items: center;
   gap: 6px;
   height: fit-content;
-  padding: 6px 15px;
+  padding: 6px 14px;
   display: flex;
 }
 .project-link-buttom{
@@ -626,6 +626,15 @@ header nav {
   line-height: 36px;
   text-align: left;
 }
+.project-stat {
+  gap: 16px 32px;
+}
+.project-buttoms {
+  gap: 8px 12px;
+}
+.project-photo-buttom{
+  padding: 6px 10px;
+}
 }
 
 
@@ -635,7 +644,7 @@ header nav {
 .footer{
   flex-direction: column;
   display: flex;
-    padding: 16px 24px;
+  padding: 16px 20px;
 }
 .footer-container{
   flex-direction: column;
