@@ -627,7 +627,7 @@ header nav {
   text-align: left;
 }
 .project-stat {
-  gap: 16px 32px;
+  gap: 16px 28px;
 }
 .project-buttoms {
   gap: 8px 13px;
@@ -665,7 +665,7 @@ header nav {
 .footer-box-main{
   flex-direction: column;
   gap: 16px;
-  width: 270px;
+  width: 350px;
   display: flex;
 }
 .footer-logo {
