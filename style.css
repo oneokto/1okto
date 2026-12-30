@@ -241,13 +241,12 @@ header nav {
   margin: 20px auto 60px;
   display: flex;
 }
-
 .home-block{
   flex-direction: row;
   align-items: center;
   display: flex;
 }
-.home-column {
+.home-column{
   flex-direction: column;
   flex: none;
   gap: 32px;
@@ -384,6 +383,9 @@ header nav {
 .main-container{
   padding: 20px;
 }
+.main-home{
+  gap: 60px;
+}
 .home-column{
   gap: 24px;
   width: 100%;
@@ -467,6 +469,9 @@ header nav {
 .adv-grid{
   grid-template-columns: 1fr;
   gap: 34px 0px;
+}
+.adv-card{
+  gap: 4px;
 }
 .adv-card-title{
   font-size: 18px;
@@ -704,15 +709,15 @@ header nav {
 }
 .footer-heading {
   color: #fff;
-  margin-bottom: 24px;
+  margin-bottom: 6px;
   font-size: 14px;
   font-weight: 600;
   line-height: 21px;
   text-decoration: none;
 }
 .footer-link-wrapp {
-  grid-column-gap: 16px;
-  grid-row-gap: 16px;
+  grid-column-gap: 12px;
+  grid-row-gap: 12px;
   flex-flow: column;
   width: 100%;
   display: flex;
