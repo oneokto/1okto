@@ -461,7 +461,7 @@ header nav {
   line-height: 24px;
 }
 .adv-card img {
-  scale: 0.70;
+  scale: 0.6;
 }
 }
 
@@ -504,7 +504,7 @@ header nav {
 .project-cover{
   flex-direction: column;
   align-items: flex-start;
-  gap: 28px;
+  gap: 48px;
   display: flex;
 }
 .project-text{
@@ -579,7 +579,7 @@ header nav {
   border-radius: 25px;
   justify-content: center;
   align-items: flex-end;
-  height: 435px;
+  height:395px;
   display: flex;
 }
 .project-img {
@@ -590,6 +590,13 @@ header nav {
   overflow: hidden;
 }
 .project-img img{
+  pointer-events: none;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  display: block;
+  position: relative;
   border-radius: 25px;
 }
 
