@@ -386,11 +386,11 @@ header nav {
 .main-home{
   gap: 60px;
 }
-.home-column{
+.home-block-column{
   gap: 24px;
   width: 100%;
 }
-.home-column-title {
+.home-column-title{
   gap: 12px;
 }
 .home-column-title h1{
