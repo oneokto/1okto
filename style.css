@@ -227,22 +227,34 @@ header nav {
   display: flex;
 }
 .main-container{
-  flex-direction: column;
   padding: 80px 24px;
+  flex-direction: column;
   display: flex;
   position: relative;
   overflow: clip visible;
 }
 .main-home{
-  flex-direction: row;
-  align-items: center;
-  gap: 42px;
+  flex-direction: column;
+  gap: 140px;
   width: 100%;
   max-width: 1280px;
-  margin: 40px auto 60px;
+  margin: 20px auto 60px;
   display: flex;
 }
-.home-column{
+
+.home-block{
+  flex-direction: row;
+  align-items: center;
+  display: flex;
+}
+.home-column {
+  flex-direction: column;
+  flex: none;
+  gap: 32px;
+  width: 632px;
+  display: flex;
+}
+.home-block-column{
   flex-direction: column;
   flex: none;
   gap: 32px;
@@ -321,7 +333,7 @@ header nav {
   font-weight: 600;
   line-height: 24px;
 }
-.main-home-img{
+.home-block-img{
   aspect-ratio: 605/668;
   background: radial-gradient(100% 100%,#647125 0% 0%,#000 50% 100%);
   flex-direction: column;
@@ -346,12 +358,12 @@ header nav {
 }
 
 @media only screen and (max-width: 1000px) {
-.main-home{
+.home-block{
   flex-direction: column;
   align-items: stretch;
   gap: 24px;
 }
-.main-home-img{
+.home-block-img{
   --ventunit-width: clamp(338px, 88vw, 462px);
   flex: none;
   width: calc(100% + 48px);
@@ -491,7 +503,7 @@ header nav {
 }
 .projects-grid{
   flex-direction: column;
-  gap: 28px;
+  gap: 48px;
   display: flex;
 }
 .project-card{
@@ -504,7 +516,7 @@ header nav {
 .project-cover{
   flex-direction: column;
   align-items: flex-start;
-  gap: 48px;
+  gap: 28px;
   display: flex;
 }
 .project-text{
@@ -579,7 +591,7 @@ header nav {
   border-radius: 25px;
   justify-content: center;
   align-items: flex-end;
-  height:395px;
+  height:384px;
   display: flex;
 }
 .project-img {
