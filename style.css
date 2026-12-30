@@ -406,12 +406,6 @@ header nav {
   margin: 0px auto;
   display: flex;
 }
-.adv-block-title h2{
-  font-size: 44px;
-  font-weight: 600;
-  line-height: 52px;
-  text-align: center;
-}
 .adv-grid{
   grid-template-columns: repeat(3,1fr);
   gap: 0px 84px;
@@ -458,17 +452,16 @@ header nav {
 }
 
 @media only screen and  (max-width: 760px) {
-.adv-block-title h2{
-  font-size: 28px;
-  line-height: 36px;
-  text-align: left;
-}
 .adv-grid{
   grid-template-columns: 1fr;
-  gap: 24px 0px;
+  gap: 34px 0px;
+}
+.adv-card-title{
+  font-size: 18px;
+  line-height: 24px;
 }
 .adv-card img {
-  scale: 0.75;
+  scale: 0.70;
 }
 }
 
@@ -734,7 +727,7 @@ header nav {
 
 @media only screen and  (max-width: 1070px) {
 .footer-box-list{
-  gap: 60px;
+  gap: 45px;
 }
 }
 
