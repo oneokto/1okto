@@ -377,7 +377,7 @@ header nav {
   padding: 20px;
 }
 .main-home{
-  gap: 60px;
+  gap: 70px;
 }
 .home-block-column{
   gap: 24px;
@@ -461,10 +461,10 @@ header nav {
 @media only screen and  (max-width: 760px) {
 .adv-grid{
   grid-template-columns: 1fr;
-  gap: 34px 0px;
+  gap: 40px 0px;
 }
 .adv-card{
-  gap: 4px;
+  gap: 0px;
 }
 .adv-card-title{
   font-size: 18px;
