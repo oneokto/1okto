@@ -413,19 +413,16 @@ header nav {
   text-align: center;
 }
 .adv-grid{
-  grid-template-columns: repeat(4,1fr);
-  gap: 16px;
+  grid-template-columns: repeat(3,1fr);
+  gap: 0px 84px;
   width: 100%;
   display: grid;
 }
 .adv-card {
-  background-color: #121416;
   border-radius: 25px;
-  flex-direction: column;
+  flex-direction: row;
   gap: 24px;
   min-width: 0;
-  min-height: 300px;
-  padding: 34px 30px 24px;
   display: flex;
   overflow: hidden;
 }
@@ -437,26 +434,21 @@ header nav {
 }
 .adv-card-title{
   color: #fff;
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 600;
-  line-height: 26px;
+  line-height: 24px;
 }
 .adv-card-desc{
   color: #8994a3;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 24px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 22px;
 }
 .adv-card img {
   height: auto;
 }
 .green-bg{
   background: radial-gradient(150% 100% at 10% 100%,#647125,#475b0f 15%,#2b3610 35%,#222610 55%,#121416 100%);
-}
-
-.green-text{
-  display: block;
-  color: #E6FF2B;
 }
 
 @media only screen and  (max-width: 1070px) {
@@ -473,13 +465,10 @@ header nav {
 }
 .adv-grid{
   grid-template-columns: 1fr;
-}
-.adv-card{
-  min-height: 200px;
-  padding: 16px;
+  gap: 24px 0px;
 }
 .adv-card img {
-  scale: 0.9;
+  scale: 0.75;
 }
 }
 
@@ -576,7 +565,7 @@ header nav {
   white-space: nowrap;
   flex-wrap: wrap;
   gap: 16px 64px;
-  margin: 24px 0 0;
+  margin-top: 24px 0 0;
   display: flex;
 }
 .stat-block{
@@ -593,12 +582,19 @@ header nav {
   font-size: 14px;
   line-height: 24px;
 }
-.project-img{
+.project-media{
   border-radius: 25px;
   justify-content: center;
   align-items: flex-end;
   height: 435px;
   display: flex;
+}
+.project-img {
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
 }
 .project-img img{
   border-radius: 25px;
@@ -613,7 +609,7 @@ header nav {
   grid-template-columns: 1fr;
   row-gap: 32px;
 }
-.project-img{
+.project-media{
   border-radius: 20px;
   order: -1;
   height: 264px;
@@ -628,6 +624,7 @@ header nav {
 }
 .project-stat {
   gap: 16px 28px;
+  margin-top: 12px 0 24px;
 }
 .project-buttoms {
   gap: 8px 13px;
