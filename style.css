@@ -253,6 +253,35 @@ header nav {
   width: 632px;
   display: flex;
 }
+.review-buttom{
+  color: #fff;
+  font-weight: unset;
+  background: 0 0;
+  border: 1px solid #ffffff24;
+  border-radius: 100px;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 4px;
+  text-decoration: none;
+  display: inline-flex;
+  transform: none;
+  width: 228px;
+}
+.badge{
+  color: #000;
+  font-size: 14px;
+  font-weight: 700;
+  background: #fff;
+  border-radius: 100px;
+  text-transform: uppercase;
+  letter-spacing: .02em;
+  padding: 3px 10px;
+  flex-shrink: 0;
+}
+.badge-text{
+  font-size: 14px;
+  font-weight: 600;
+}
 .home-column-title{
   flex-direction: column;
   gap: 24px;
